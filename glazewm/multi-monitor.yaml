@@ -125,22 +125,22 @@ workspaces:
   - name: '1'
     # display_name: "1: Browsers 💛"
     display_name: "1"
-    bind_to_monitor: 1
+    bind_to_monitor: 1 
     keep_alive: true
   - name: '2'
     # display_name: "2: Misc ❤️"
     display_name: "2"
-    bind_to_monitor: 1
+    bind_to_monitor: 1 
     keep_alive: true
   - name: '3'
     # display_name: "3: Code 🧡"
     display_name: "3"
-    bind_to_monitor: 1
+    bind_to_monitor: 1 
     keep_alive: true
   - name: '4'
     # display_name: "4: Work 🩷"
     display_name: "4"
-    bind_to_monitor: 0
+    bind_to_monitor: 0 
     keep_alive: true
   - name: '5'
     # display_name: "5: Misc 💚"
@@ -190,11 +190,11 @@ window_rules:
     match:
       # Matches "powershell.exe" (Windows PowerShell) or "pwsh.exe" (PowerShell Core)
       - window_process: { regex: "WindowsTerminal" }
-  - commands: ["move --workspace 2", "set-floating --centered=true"]
+  - commands: ["move --workspace 4", "set-floating --centered=true --width=80% --height=80%"]
     match:
-      # Matches MobaXterm.exe
-      - window_process: { regex: "MobaXterm" }
-  - commands: ["move --workspace 5"]
+      # Matches OneNote.exe
+      - window_process: { regex: "ONENOTE" }
+  - commands: ["move --workspace 3"]
     match:
       # Move code editors to workspace 5.
       - window_process: { regex: "Code|sublime_text|notepad++|atom|Antigravity" }
@@ -205,6 +205,7 @@ window_rules:
   - commands: ["set-floating --centered=true --width=80% --height=80%"]
     match:
       - window_process: { equals: "explorer" }
+
 
 binding_modes:
   # When enabled, the focused window can be resized via arrow keys or HJKL.
@@ -397,4 +398,3 @@ keybindings:
   #   bindings: ['alt+0']
   # - commands: ['move-workspace --direction left', 'focus --prev-active-workspace']
   # bindings: ['alt+0']
-
